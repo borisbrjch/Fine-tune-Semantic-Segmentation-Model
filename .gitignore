@@ -1,0 +1,17 @@
+# BDD100K data: local only, never commit (size + dataset terms)
+bdd100k/
+bdd100k_seg/
+bdd100k_labels_release/
+*.zip
+
+# Training artifacts
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
